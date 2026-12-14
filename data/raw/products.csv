@@ -1,0 +1,9 @@
+product_id,product_name,category,unit_cost,unit_price,reorder_level
+PRD-101,Industrial Safety Helmet,PPE & Safety,180.0,320.0,50
+PRD-102,Heavy-Duty Steel Boots,PPE & Safety,550.0,950.0,30
+PRD-103,High-Visibility Reflective Vest,PPE & Safety,65.0,140.0,100
+PRD-104,Hydraulic Valve Assembly,Maintenance,1200.0,2100.0,15
+PRD-105,3-Phase Industrial Motor,Maintenance,4500.0,7200.0,8
+PRD-106,Copper Wiring Roll (100m),Electrical,850.0,1450.0,25
+PRD-107,Circuit Breaker Panel 60A,Electrical,620.0,1100.0,20
+PRD-108,Digital Multimeter Pro,Diagnostics,410.0,780.0,25

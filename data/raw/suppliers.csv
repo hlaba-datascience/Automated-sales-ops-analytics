@@ -1,0 +1,5 @@
+supplier_id,supplier_name,region,sla_days
+SUP-01,Apex Industrial Supply,Gauteng,3
+SUP-02,KZN Heavy Equipment,KwaZulu-Natal,5
+SUP-03,Cape Electro & Parts,Western Cape,6
+SUP-04,Vaal Logistics & Hardware,Gauteng,4
